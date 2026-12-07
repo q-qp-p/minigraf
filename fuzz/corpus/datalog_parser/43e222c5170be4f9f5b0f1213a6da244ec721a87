@@ -1,0 +1,3 @@
+(query [:where [?:nae ?,] :where [?:nad :z,] (jot [? :_? :b ?? +:b_])[?:naed ?,] (not(query [:with:where [] :where [?:nad :z,] (t [? 63001824451])]?)
+ [? :db/valid-to ?_8_R8])(qot [?824b ?_db_])[?:naed ?,] (not(query [:where [] :where [?:nad :z,] (t [? :db8])(qot)])
+ [? :db/valid-to ?_8_8])(qot [? 63001824451?])])

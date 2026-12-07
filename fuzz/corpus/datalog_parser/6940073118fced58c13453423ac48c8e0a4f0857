@@ -1,0 +1,1 @@
+(query [:where[?:e n](not(q>>)(q)(qe)(q)(ye>)(E))])

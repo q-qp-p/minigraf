@@ -1,0 +1,1 @@
+(query [:where [?:Je? m](m?[eue?e])(not [?efalse:b h])])

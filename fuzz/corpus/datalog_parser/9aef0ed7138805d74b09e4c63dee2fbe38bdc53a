@@ -1,0 +1,1 @@
+(query [:find ?e :where (rulA ?e ?_t)(A-i#uuid "00000000000000000000000463485483"eS)])

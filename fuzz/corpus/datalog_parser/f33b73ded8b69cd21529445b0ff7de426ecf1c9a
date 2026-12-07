@@ -1,0 +1,1 @@
+(query [:where (E:A001o)(or(qu0:?n0)(s:nil5)(l  :fzen0)(not(qry [e[?]]))(e[e]))])

@@ -1,0 +1,1 @@
+(query [:where[? :ebo ?olen?][(-:w:wi)]:where[? :bo ?n?][(-:w:wi)]])

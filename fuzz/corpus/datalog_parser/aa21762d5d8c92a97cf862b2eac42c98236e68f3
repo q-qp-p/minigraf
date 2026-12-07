@@ -1,0 +1,1 @@
+(query [:where[?e0:/namen ?] [?e :e ?n] (not(q0rT)[(fx ?)?n] (nd)[(fx ?y)  ?] (tru5 Qy) ) [2t ?y]])

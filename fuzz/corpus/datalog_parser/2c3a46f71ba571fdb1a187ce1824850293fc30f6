@@ -1,0 +1,3 @@
+(query [:with ?e :find (count ?e) 
+ ? ?:where [?	 :Nam_  ?n](count ?) 
+:find (count ?e)?:where [?e:nae ?n]])

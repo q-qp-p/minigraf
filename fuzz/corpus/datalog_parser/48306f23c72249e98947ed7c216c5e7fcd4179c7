@@ -1,0 +1,1 @@
+(query [:where [?e :e :db/tx-coun] (or-join [ ?e ?e ?_?ed ?e ?e ][d ?ej ?j])])

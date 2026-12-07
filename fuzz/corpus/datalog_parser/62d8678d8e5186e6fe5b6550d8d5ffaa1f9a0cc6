@@ -1,0 +1,3 @@
+(query [:where(or(or(eCD
+) [?n :e ?n] (not(EEE) [?e:db/valid-from scc63042??_]
+) [?e :e ?n] ) ) ])

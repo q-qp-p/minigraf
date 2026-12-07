@@ -1,0 +1,1 @@
+(query [ :where [:whemmm ?lFn?nnlyfn ?g]  [$e:db/t?nlyfn ?g]  [$e:db/n ?g]  [$e:db/t?nnlyfn ?g]  [$e:dBn ?g]  [$e:db/t?nlyfn ?g]  [$e:dx-ddlynnulyn?nnlyfn ?g]  [$e:db/t?nnlyfn ?g]  [$e:db/tn ?g]  [?e:db ?c] (not-join [?lysnufn ?c]  [?equqqq?e ?fn?d e])])

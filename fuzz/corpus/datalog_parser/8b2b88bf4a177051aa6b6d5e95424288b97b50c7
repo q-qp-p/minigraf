@@ -1,0 +1,1 @@
+(query [ :where(r>nil>?e)(que>nil)(e>nil)])

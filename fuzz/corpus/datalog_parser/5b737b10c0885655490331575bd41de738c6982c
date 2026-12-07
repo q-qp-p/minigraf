@@ -1,0 +1,2 @@
+(query[:where [?	ame ?n](not-join[?falsejjj ? ](no(E404)) [? :db/tx-id ??])
+]),,

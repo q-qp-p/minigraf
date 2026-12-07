@@ -1,0 +1,2 @@
+(query [:where [(=:rue"")  ][(integer?
+?n "e")]])

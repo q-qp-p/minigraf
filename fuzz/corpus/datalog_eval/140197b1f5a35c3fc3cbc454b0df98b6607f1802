@@ -1,0 +1,1 @@
+(query [:find ?n :where [?e ? ?c] [?eb ?l6330e ?n] [( =?n "")]])

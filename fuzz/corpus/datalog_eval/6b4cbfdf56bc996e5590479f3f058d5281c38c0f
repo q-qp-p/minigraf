@@ -1,0 +1,2 @@
+(query [:find ?n :where [e ?ufn ?g](query [ :whgre [?e ??n] [(>:?n "")?]])
+[?e ?lynnee ?n] [(>true"e")]])

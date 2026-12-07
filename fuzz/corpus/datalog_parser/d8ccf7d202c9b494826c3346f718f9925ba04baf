@@ -1,0 +1,1 @@
+(query [:find ? ?:where[?e :Name ?n] (n [?ne true]):where  (nm ?[e :d true n* true]):where [?e :na ?n] (nm:nlA[:d true nzd t])])

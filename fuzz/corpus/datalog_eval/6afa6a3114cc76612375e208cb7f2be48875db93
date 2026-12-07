@@ -1,0 +1,1 @@
+(query [:find ?n:distinct :where [?e ??lnenFFyneFFFqfn ?c]:find ?n :where [?e ?fn6nuffl2e ?n] [(>=?n "n")?]])
