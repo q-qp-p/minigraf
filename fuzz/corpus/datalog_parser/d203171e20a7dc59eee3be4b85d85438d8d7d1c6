@@ -1,0 +1,1 @@
+(query [:where (p:S)(A?)(en0)(A)(A0)(A)])

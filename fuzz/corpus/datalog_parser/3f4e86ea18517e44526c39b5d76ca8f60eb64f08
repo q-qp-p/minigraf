@@ -1,0 +1,5 @@
+(query [:where[?	 :NXmmi103445577103345e ?n](transactt[4r4]e(rle[pp(TTTTTTx31)])? ?)(A:eAACd ?e ?unt ?e) ;whe?erue])])
+:find  ?e ?:where [?	 :Name ?n](not-join[](qu [:where (A#{}s) 0])[?e:db/valit (qAAA1ue[:ue])])
+:find  ?e ?:where [?	 :Name ?n](not-join[](query [:wehre (A#{}s) 0])[?e:db/vA(query [:?rue])])
+:find (count ?e) ;ind (countwr} [:
+])

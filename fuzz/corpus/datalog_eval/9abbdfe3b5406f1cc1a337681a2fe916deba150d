@@ -1,0 +1,1 @@
+(query [ :where [?lyun e?n ?s7002] (or[ea  ?pf ?n] [(>=?n "e")??])])

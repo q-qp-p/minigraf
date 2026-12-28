@@ -1,0 +1,1 @@
+(query [:where(n:I#{})(e f#{}?c:w)])

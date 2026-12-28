@@ -1,0 +1,2 @@
+(query [:where [?:nae ?,] (not(query [:we [?:nad :z,] (t [?02])]?)
+ [? :db/valid-to ?_d82445?])])

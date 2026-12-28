@@ -1,0 +1,2 @@
+(query [:where [?e :or ?c] (not[?e :clor ?c] (me5?acacthe-[?m]-))]
+)

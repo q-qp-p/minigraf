@@ -1,0 +1,1 @@
+(query [:where (not [-?*n][Ge :c:u] [G :c? or][oT:co:u] [G?e :a:u])])

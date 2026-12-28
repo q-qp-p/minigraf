@@ -1,0 +1,1 @@
+,(query[:where[_:name ?n]:where [??d_:name ?n]])

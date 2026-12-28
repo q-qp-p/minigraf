@@ -1,0 +1,1 @@
+(query[:where (or(and(q5)(d) ) ) (n:TX)])

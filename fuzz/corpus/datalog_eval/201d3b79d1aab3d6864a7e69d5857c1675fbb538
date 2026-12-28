@@ -1,0 +1,1 @@
+(query [:find ?n :where [?e ? ?c] [?e ?333e ?n] [(>,?n"d")]])

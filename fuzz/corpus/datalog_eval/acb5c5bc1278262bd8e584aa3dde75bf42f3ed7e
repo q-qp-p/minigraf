@@ -1,0 +1,2 @@
+(query [:find ?e :where [?e ? ?c] (not-join [?e] [?__:iveez e2e](drule)(qq)(ql/BB?Nq)(qqn)(qqff)) (l<<)(q0:le(o ))]
+)

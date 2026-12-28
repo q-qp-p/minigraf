@@ -1,0 +1,1 @@
+(query[:where (not [?_?e :d true])(not [?_?e :d tre]):where  (not [?_?e :d t]):where [?e:namg ?n] (not [?_?e :d nzd])])

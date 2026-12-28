@@ -1,0 +1,2 @@
+(query [:with ?e ?:where [?	 :m ?n](not-join[?e][?e:d ?] (T)[(fx ?ie)])
+:where [?e:na ?nn],,]),,

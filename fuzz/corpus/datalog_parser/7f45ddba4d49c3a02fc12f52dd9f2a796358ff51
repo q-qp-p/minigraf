@@ -1,0 +1,2 @@
+(query[:where [?	a ?n](not-join[?falsejjj ? ] [? :db/tx-id ?])
+]),,

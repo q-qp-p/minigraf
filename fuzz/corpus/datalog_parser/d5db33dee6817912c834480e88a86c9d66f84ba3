@@ -1,0 +1,2 @@
+(query [:find ?e :where [?e :nanm#{}][:m :i#{}][:m :n#{}][:m :n#{}][:-
+t ?y]])

@@ -1,0 +1,1 @@
+(query [:where[?0:n ?][:e e n] (not(qu1))(or(a) )])

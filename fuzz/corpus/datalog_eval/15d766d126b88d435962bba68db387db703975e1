@@ -1,0 +1,1 @@
+(query [ :where [?Cmmmmmmmm ?lfu ?c]  [?e ?lynnueqfn ?c]  [?m ?lor ?c] (not  [?c:db/tx-id ?c]   )])

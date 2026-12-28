@@ -1,0 +1,3 @@
+(query [:where(CA ?e);je?
+:find  ?e ?:where [5 :Name ?n]:find(count ?e)
+:find  ?e ?:where [?	 :Ne ?f](A3?_ ?y:e)[(fx ?y) ?n] ])

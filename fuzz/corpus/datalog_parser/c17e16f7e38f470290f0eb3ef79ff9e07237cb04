@@ -1,0 +1,2 @@
+(query [:with ?e :where [z/ Na Io](not-join[][fae:al()])
+:find(c ?e)])

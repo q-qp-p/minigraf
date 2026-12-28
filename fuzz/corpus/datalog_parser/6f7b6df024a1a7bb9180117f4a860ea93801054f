@@ -1,0 +1,1 @@
+(query [:find ?e :where [?e :m?e q] (nrult [e]):where [$e e ?gvvv ]  [$e ?Name ?](not[?j :nn ?_][$um:db/valid-to ?_][ 0tatfact n])])

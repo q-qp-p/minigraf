@@ -1,0 +1,1 @@
+(query [:where [?e ?nmjFqfn ?c]  [?e ?ny ?g]  [?e:db/tx-id :aog]  [?e:db/tx-id :as]])

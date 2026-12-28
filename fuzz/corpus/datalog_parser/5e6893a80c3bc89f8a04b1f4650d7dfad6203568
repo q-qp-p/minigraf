@@ -1,0 +1,3 @@
+(query[:with ?e ?:where [N :ime ?n](not-join[]
+[e :n n] [(fx ?y)  ?n] (ewO)[(x ?y)  ?n] [(fx)])
+:f])

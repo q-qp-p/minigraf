@@ -1,0 +1,1 @@
+(query[:where[(=:fr:x)?](or[(=:fr:x)?0])])

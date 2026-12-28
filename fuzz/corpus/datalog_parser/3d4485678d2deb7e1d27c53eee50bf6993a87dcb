@@ -1,0 +1,1 @@
+(query[:where [?eW:Name ?n] (not [?_?e:bp "A"][:e/0 :2n "e"][:e/1 aZa ?_][?e t e])[?e :Name ?nvv] (pot [?e te])])

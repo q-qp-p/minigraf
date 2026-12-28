@@ -1,0 +1,2 @@
+(query[:find ?e:where [?e :lor ?c](query[f?e (no[t{}ivev(qUe)])])(not[?e])
+])

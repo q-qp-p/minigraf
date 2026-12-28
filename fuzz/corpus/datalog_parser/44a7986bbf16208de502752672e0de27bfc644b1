@@ -1,0 +1,1 @@
+(query [:where (pd ?efrend ?)(or(q[]))(or(qu[]))(or(q[e]))])

@@ -1,0 +1,2 @@
+(query [:with ?e  ?e ?:where [?	 :NXme ?n](tbanc ?e) ;
+:find (count ?e)  :where[?e:nae ?n]])

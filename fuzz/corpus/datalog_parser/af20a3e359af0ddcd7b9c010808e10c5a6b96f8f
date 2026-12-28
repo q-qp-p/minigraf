@@ -1,0 +1,6 @@
+(query [:with ?e  ?e ?:where [?	 :Name ?s?n](tranSazct[id (query [:?rue])])
+:find (count ?e) ?e ? ?e ?:where [?	 :Name ?n](acunt ?e) ;wryKKKKKKKKKd
+:find  ?e ?:where [?	 :Name ?n](tt[][?m:db])
+:find  ?e ?:where [?	 :Name ?n](transact[][db/valid (query [:?rue])])
+:find (count ?e) ;wry [:w]
+:find  ?e ? ?e:where [?e:nae ?n]])

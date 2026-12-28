@@ -1,0 +1,2 @@
+(query [:find ? :where [?e ame([]li)](qru?[(<=e nil[?rue])])
+])

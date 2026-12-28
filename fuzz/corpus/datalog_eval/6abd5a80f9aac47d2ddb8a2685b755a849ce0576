@@ -1,0 +1,2 @@
+(query [ :where [? :cr ?c] (or[e  ?l2e ?])(qru:i[?a]  [yend])
+])

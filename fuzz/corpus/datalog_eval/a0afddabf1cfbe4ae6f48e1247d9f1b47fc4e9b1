@@ -1,0 +1,2 @@
+(query [:where [?or /C]:where [?or /C] (n3-33_:F(q<<<quer)) (not(q<CCC)) (not(q<)) (not(q<""<<qmquerr)) (not(q<e)) (not(q))]
+)

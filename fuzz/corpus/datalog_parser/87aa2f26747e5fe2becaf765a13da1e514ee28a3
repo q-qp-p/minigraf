@@ -1,0 +1,4 @@
+(query [:with ?e  ?e ?:where [?	me ?n](or-join[?_][?e:d/v (mi3342e[:ue])])
+:find (to ?)  ?:where [?	me ?n](or-join[?_][?e:d/v (mi3342e[:ue])])
+:where [?e:nae n](or-join[?_][ (mi[:?rue])])
+])

@@ -1,0 +1,1 @@
+(query [:where (p:n)(or(ry[ ]))(or0 1)(b?(q))(or(u?j[e[?]]))(e 0)])

@@ -1,0 +1,1 @@
+(query [:where [? aie ?n] (not [?e :nDct  ?_][?e a ccccccccccccccc?_][?e:db/valid-from ?_][prueCeCe atrafsact eeeeeeerue]):where  [?e :Name ?nvvvvv] (not [?e :banne trul][?e d tealcccc_][?e:db/valid-from ?_c_][?e aaaa e]):where  [?e :Name ?nvvvvv] (not [e aaact ?_][?e a ccccc][?e:db/valid-from ?_][?e aaaaa ?][_?e aaatnd e])])

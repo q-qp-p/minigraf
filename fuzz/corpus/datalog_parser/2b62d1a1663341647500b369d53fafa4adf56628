@@ -1,0 +1,3 @@
+(query [;wrip])
+:find (count ?e):distinct ;
+:find (count ?e) :where [?e:nae ?n]])

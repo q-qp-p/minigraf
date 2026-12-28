@@ -1,0 +1,1 @@
+(query [ :where(or[e=?e][e?=ae?] [(>nil "/")?s]  [?e? ?TFnnl2e ?o] [(>nil "")?s]q)])

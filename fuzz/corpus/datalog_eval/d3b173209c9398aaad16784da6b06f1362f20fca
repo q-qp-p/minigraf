@@ -1,0 +1,3 @@
+(query [ :where [?e ?lynnueFn?dfn ?g]  [?e:db/tx-id ?chmhaaaaac] (or[?e?_  ?l1e ?])(qru:i[fyend ? _:where[?e :m()]])
+ (or[?_  ?l0e ?])(qruCi[fyend[?e :m()]])
+])

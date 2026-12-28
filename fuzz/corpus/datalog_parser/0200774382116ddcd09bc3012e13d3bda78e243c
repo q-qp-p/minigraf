@@ -1,0 +1,1 @@
+(query [:where(n:T)[(x:V)?][(x:_)?](n X)])

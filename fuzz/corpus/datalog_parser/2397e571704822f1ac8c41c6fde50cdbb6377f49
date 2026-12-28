@@ -1,0 +1,1 @@
+(query [:where[?e e ?n] (n?[]) (not[?e nz ω])[e a ?] (not[?e :Q u])])

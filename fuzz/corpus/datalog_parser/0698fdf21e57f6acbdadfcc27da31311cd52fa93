@@ -1,0 +1,8 @@
+(query [:with ?e  
+:find (count ?e) ;wrrue])])
+:find  ?e ?:where [?	 :Name ?n](not-join[][?e:db/lu "e"][:e?2 :n ?_][?:db/vodil ?_][?:db/valid-from ?e?_][?:jnnnntnnjjjj (query [:ue])])
+:find (count ?e) ;wry [whe?eru?e)]he?)])
+:find  ?e ?:where [?	 :Name ?n](not-join[][?e:db/valid (quezy [:?rue])])
+:find (count ?e) 
+:find (count ?e) ;act[][?ewry wry [#:wi[:
+:find (count ?e) :where [?e:nae ?n]])

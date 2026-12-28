@@ -1,0 +1,1 @@
+(query [:where [(n$f)] [(s-$f)] [(oh?$f)]])

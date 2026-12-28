@@ -1,0 +1,1 @@
+(query [:where [?eqn ?nn ?n] [(>=nil"n")]])

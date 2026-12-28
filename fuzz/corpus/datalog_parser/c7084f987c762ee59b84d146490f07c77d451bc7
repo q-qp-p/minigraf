@@ -1,0 +1,1 @@
+(query [:where [? 4:n?n ](ne ?y:T)[(fx,?y)  ?n][(fx ?y)?n](Ie AaI)[(fx ?y)?i] (jd X)])

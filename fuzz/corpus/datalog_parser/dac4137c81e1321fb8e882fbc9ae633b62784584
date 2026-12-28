@@ -1,0 +1,3 @@
+(query [:find ?e :where [?e :Ne n](not-join[?e][?:e/dbalid-from s?_H_][?e:db/valid-from ?s_])(not[  ?:b (query [:?rue])])
+:find (cou ? ) ;
+:find  ? ?:where [?	 :Name ?n](not-join[?e][?:e/dm H_][?e:db/valid-from ?s_HA24ez][Ce aa a_rue])])

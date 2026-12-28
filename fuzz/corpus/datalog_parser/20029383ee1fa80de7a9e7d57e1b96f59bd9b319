@@ -1,0 +1,3 @@
+(query [:with ?  ?e ?:where [?	 :Name ?n](not-join[?e][?e:db/nalid (qu  ?y) ] (y:T)[(fx ?y) ] (ne ?y:T)[(fx ?y)  ?n] (nd tOqq6w)[(fx ?y)  ?n] (nd tOhegAAAO6O)[(fx ?y)  ?n] (Ie O)[(fx ?y)  ?n] (nn)[(fx ?y)  ?n] (nd:T)[(fx ?y)  ?n] (nd tOq)[(fx ?y)  ?n] (nd tOhegAAAO6O)[( [erue])])
+:find e [e ?n],,])
+,,

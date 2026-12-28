@@ -1,0 +1,1 @@
+(query[:find ?:where [E me ?n] (nonot[no2])(not [A0:banl tru])[?e me ?] (not[_ :ba  true])])

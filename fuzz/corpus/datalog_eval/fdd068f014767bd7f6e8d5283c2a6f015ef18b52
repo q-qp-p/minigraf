@@ -1,0 +1,2 @@
+(query [:where(query [, :wh[(>=?n "e")?s]  [nnnyFnnynepfl5e ?n] [](>=?n "?e")?s] ) (not-join [?e ?_cCn] [(>=?n "?e")?s])[?e ?neyluVFn ?n] [(>=?n "?
+e")?s]  (not-join [?e ?_cCn] [(>=?n "?e")?s])])

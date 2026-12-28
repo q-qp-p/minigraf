@@ -1,0 +1,1 @@
+(query [ :where [?eh uhr ?c] (or(q nn)(and qq)Bq?:w)])

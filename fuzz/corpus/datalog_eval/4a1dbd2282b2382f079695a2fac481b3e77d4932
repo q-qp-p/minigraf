@@ -1,0 +1,2 @@
+(query [ :where [:asc?ehO:oln?laaaaa ?g]  [?e:dFF-nnyEEEqfn ?c]  [?_?e ?lysnufn ?aaaaac] (or[?e:oln?laaaaaa ?g]  [?e:db/tx-id ?c])
+])

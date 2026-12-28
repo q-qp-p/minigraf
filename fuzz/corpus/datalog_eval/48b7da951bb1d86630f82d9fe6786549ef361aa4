@@ -1,0 +1,1 @@
+(query [, :where [?e?e ? ?g]  [?e ?xFFFFF ?c] (not  [?e:db/tx-id :as-of?c]  [?e fnfn ?g]  [?e:db/tx-id :c]  [?e ?istinctufun ?ke])])

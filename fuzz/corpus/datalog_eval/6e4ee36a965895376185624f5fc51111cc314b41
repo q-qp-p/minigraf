@@ -1,0 +1,2 @@
+(query [:where (n1?A3_:Fi(C)) (nkt(CC<<?)) (nkt(q<CCC)) (nkt(q<CC)) (nkt(q<CCc))]
+)

@@ -1,0 +1,2 @@
+(query[:where [;
+(!=:t:i)](u (y) )[1t y]])

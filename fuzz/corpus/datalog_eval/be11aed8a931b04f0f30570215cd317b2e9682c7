@@ -1,0 +1,2 @@
+(query [ :where [?E ?nn ?c](qu:e[[]])
+ [?n ?ly  ?uunm?n] [(>=?n "")]])

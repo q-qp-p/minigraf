@@ -1,0 +1,1 @@
+(query [:where [?e :Nae ?n] (or-join [ ?e ?e ?n][?jj:lnale ""][:鉑t-e/6 :nale ""][:te/1 :na ?jn])])

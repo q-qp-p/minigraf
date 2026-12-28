@@ -1,0 +1,1 @@
+(query[  :where [?F?_:me ?n]:where[?_:name ?zz]])

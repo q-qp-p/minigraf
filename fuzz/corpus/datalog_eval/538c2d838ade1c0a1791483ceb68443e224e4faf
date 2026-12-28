@@ -1,0 +1,3 @@
+(query [ :where  (or-join[?_][?n?=e]  (or-join[?_][
+*?e:ee]) (and(qy :re [?e ])(qqq?:aoln?Clr[?e ])(qqqy :re [?e (o)])
+))])

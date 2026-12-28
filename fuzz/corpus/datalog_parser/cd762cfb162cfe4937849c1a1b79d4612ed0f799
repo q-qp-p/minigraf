@@ -1,0 +1,4 @@
+(query [:with ?:where [?	 :Name ?n](not-join[?][e:dvalid (ry [:?re 4e])])
+:find  ?e ?:where [?	 :Fame ?n](not-join[?][e:db (qupa1 [:?rue])])
+:find (count ?e) ;whe7e]))
+:find ?e ?:where [?	 :Name ?n] [?e:nae ?n]])

@@ -1,0 +1,1 @@
+(query [:find  ?e:where [?e :Nam ?] (o[true])(mt[?,true]) (g[:nzd true])])

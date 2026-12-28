@@ -1,0 +1,3 @@
+(query [:where(A?eencount ?e);e?eru)
+:find (count ?e) ;)
+:find (count ?e):find  ?e ?:where [?	 :Nam ?n](n ?y:e)[(fx ?y) ?n] ])

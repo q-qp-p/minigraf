@@ -1,0 +1,2 @@
+(query [:where [?or /C]( _:Fino(q3)) (not(q) (nu))]
+)

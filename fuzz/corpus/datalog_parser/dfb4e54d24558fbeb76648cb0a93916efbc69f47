@@ -1,0 +1,1 @@
+(query[:where (or(z? ?)(z ?:na)(z3 ?:a))])

@@ -1,0 +1,2 @@
+(query [:with ?:where(not-join[][?e:db/tx-id ()])
+:where [e:na ?n]])

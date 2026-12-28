@@ -1,0 +1,3 @@
+(query [:where[?e ?lo ?c] (t(qu)[
+*?e:ee]) (not(q[??])[
+0?e:ee])])

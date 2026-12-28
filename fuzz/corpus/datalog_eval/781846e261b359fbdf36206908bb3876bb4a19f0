@@ -1,0 +1,1 @@
+(query [ :find ?e :where [?e a tw] (not-join [?e] [ie:n ?g]  [?e zynnfn ?g]  [?e:db/tx-id ?c?e_])])

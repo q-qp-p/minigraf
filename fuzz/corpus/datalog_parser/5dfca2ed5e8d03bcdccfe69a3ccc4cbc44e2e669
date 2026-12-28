@@ -1,0 +1,1 @@
+(query [:where [?:jjjjjjjjji3 ?_][?:db/valid-from ?e?_,] (not [48241ea ?_][?:db/vo ?_][?:db/valid-from n])(notno2 [?])])

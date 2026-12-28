@@ -1,0 +1,1 @@
+(query [:find ?e :where [?e l ?c] (w_e[eboozAe]7[?e])(q:unmi[e])(n?[e]7[?ooAe])(n??_e[eoAe]3[?e])])

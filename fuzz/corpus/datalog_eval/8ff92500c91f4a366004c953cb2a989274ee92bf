@@ -1,0 +1,1 @@
+(query [:find ?e :where(or-join[][ooe :c?ol c][TT?oo:c?ol oc][T?ee l rc][?e o:wil]?revract)])

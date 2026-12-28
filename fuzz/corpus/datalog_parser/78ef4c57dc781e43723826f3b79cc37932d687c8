@@ -1,0 +1,2 @@
+(query [:with ?e  ?e ?:where [?	 :Name ?](nsact[ ([e])])
+:find (count ?) (count ?e) :where [?e:na ?n]])

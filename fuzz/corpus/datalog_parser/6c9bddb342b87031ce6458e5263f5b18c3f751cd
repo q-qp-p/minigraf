@@ -1,0 +1,1 @@
+(query [:find ?:where [?e e ??] (ne0 ?y)[(fx ?y)?](n:U)[(fx 73) ][(fx 25) ] (n:T)[(f 70)]])

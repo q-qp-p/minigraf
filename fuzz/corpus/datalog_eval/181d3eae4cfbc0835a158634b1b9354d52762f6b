@@ -1,0 +1,1 @@
+(query [:where[bb ?n ?n] [(- ?n "e")?]])

@@ -1,0 +1,3 @@
+(query [:where [?:naed ?,] (not(query [:wihere [] re [?:nad :z,] (t [?])]?)
+ [? :db/valid-to ?_d_])[?:naed ?,] (not(query [:where [:n:z,] (t [? 26003648902])]?)
+ [? :db/valid-to ?_818])])

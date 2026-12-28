@@ -1,0 +1,1 @@
+(query [:where (E:o)(or(qun)(s:l5)(l)(n)(e[e]))])

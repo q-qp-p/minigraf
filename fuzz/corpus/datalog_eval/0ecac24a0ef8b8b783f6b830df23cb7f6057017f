@@ -1,0 +1,2 @@
+(query [:where [?or /C/]:where[?l /C] (not(qqm:cc))( not(qq:r))( not(pqm:cob))]
+)

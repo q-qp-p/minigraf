@@ -1,0 +1,1 @@
+(query[:where(p n)(A:-4--- :f)])

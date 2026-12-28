@@ -1,0 +1,1 @@
+(query [:where [:e :l ?ch]  [?e ?eFr ?c]  :where [:e :cr ?z] (nj[?p])(ej[?e-])])

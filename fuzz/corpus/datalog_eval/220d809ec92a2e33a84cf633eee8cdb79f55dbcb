@@ -1,0 +1,2 @@
+(query [:where [?or /C] (n3333_:Fin(qCC))(not(q<)) (not(q<ffer)) (not(q<<Cqmuer))]
+)

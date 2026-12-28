@@ -1,0 +1,3 @@
+(query [:where [?	 :Nae ?n](not  (n:e:T)[(jjf ?)  ])
+:find (count ?e) :where [?e:e ?n],,])
+,,

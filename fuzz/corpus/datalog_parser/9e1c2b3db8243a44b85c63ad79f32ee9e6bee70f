@@ -1,0 +1,1 @@
+(query [:where[?e:e n] (not [?e e e][?e d ?][?g:db/valid-from ?])])

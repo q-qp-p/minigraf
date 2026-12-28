@@ -1,0 +1,1 @@
+(query [ :where(ne ?y:T)[(fh ?y)  ?n]  [(cx ?y)  ?n] (jeh gOO)[(f ?y)  ] [(fx ?y) ?n] (nd X)])

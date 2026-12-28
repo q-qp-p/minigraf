@@ -1,0 +1,1 @@
+(query [:where (A?:b)(E:?)(E:A:?)(E:fp0)])

@@ -1,0 +1,1 @@
+(query [:where [?e :mOe na?n] (or(D)[?e:db/valid-from scc][?e:db/valid-from s?][?e:db/valid-from s?_HK_][?e:db/valid-from :n] (OA) ) [2nt ?y]])

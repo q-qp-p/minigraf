@@ -1,0 +1,1 @@
+(query [:find ??:where [?:e ?n] [?e e ?v](not[?e a n])(not[e e tru])])

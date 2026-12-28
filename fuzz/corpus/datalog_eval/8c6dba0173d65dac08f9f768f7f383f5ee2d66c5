@@ -1,0 +1,1 @@
+(query [ :where [?e?Plyune ?n ?s00002] (or[(>=?n "e")??])])

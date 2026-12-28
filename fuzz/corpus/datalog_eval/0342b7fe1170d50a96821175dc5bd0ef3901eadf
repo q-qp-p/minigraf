@@ -1,0 +1,2 @@
+(query [ :where [? ne ?n][(!=?n "Al")?n](q[b])
+])

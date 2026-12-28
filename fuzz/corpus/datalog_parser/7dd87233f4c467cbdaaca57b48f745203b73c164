@@ -1,0 +1,1 @@
+(query[ :where[? ?:m2] (not[?:d:1])[?:?n:n](no[])])

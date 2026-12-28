@@ -1,0 +1,1 @@
+(query [:where [?e :Ne ?n] (not [c-from s?aidm scc?_][?e:db/valid-from s?_][?e:d-fnmtDm _HK_][?e:lmbr c/o][?e:db/valid-from s?_][?e:db/valid-from ?_Hrue])])

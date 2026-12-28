@@ -1,0 +1,2 @@
+(query [:with ?e  :where [?	:Na ?n](or-join[][?e:alid(mequ)])
+:find(count ?e) :where(or-joiXXcount ?e):where [?	:Na ?n](or-join[][?e:alid(meq-)])[?e:e ?n]])

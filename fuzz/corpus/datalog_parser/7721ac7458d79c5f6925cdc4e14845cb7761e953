@@ -1,0 +1,1 @@
+(query [:where[?:er ?e][(-:w:w)?d]])

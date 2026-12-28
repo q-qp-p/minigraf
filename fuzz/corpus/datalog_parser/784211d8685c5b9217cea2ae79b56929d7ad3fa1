@@ -1,0 +1,1 @@
+(query [:where (not [? :b ?_A5])(not [? ? ?])(nmt [ ])[? ?:adn,](n[? :01])(no2 [?])])

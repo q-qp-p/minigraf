@@ -1,0 +1,1 @@
+(query [:find ?惃 :where [?e ?nfafnn ?g] [?e:db/tx-id ?c]   [?e:db/tx-count ?c]   [(>=?n "e")]])

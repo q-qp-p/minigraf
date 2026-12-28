@@ -1,0 +1,1 @@
+(query [:with ?e0:where [phe:name ?_] (or(q:db/vTT)[(integer? ?y)?n][(integer? ?y)  ?n] (nT)[(integer? ?y)  ?n] (AA)[(integer? ?y)  ?n] (ndmey) ) [4x]])

@@ -1,0 +1,2 @@
+(query [:find ?n :where (query[:as-of
+2])[??N ?lysn ?] [(>=9."")?n] [(>=9."")?]])

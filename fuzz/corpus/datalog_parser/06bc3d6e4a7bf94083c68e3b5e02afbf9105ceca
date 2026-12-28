@@ -1,0 +1,1 @@
+(query[:where [(=:r:x)?n](or[(=:fr:3x)?n])])

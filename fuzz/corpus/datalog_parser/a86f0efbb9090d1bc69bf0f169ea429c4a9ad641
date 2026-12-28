@@ -1,0 +1,2 @@
+(query [:where [?	 :Nae ?n](not-join[?e][?e:d ?] (n:T)[(fx 36)  ]  (n:T)[(fx 16)  ])[?e:e ?n],,])
+,,

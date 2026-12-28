@@ -1,0 +1,1 @@
+(query [:where [?e ?ln ?g]  [$e:Enn ?g]  [$e:db/tx-id :c]  ])

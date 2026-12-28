@@ -1,0 +1,1 @@
+(query [:where (ne ?y:Td?-)[(fx ?y) ?n] [(x ?y)?] (I AI)[(/1 ?y)  ?] ])

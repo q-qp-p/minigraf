@@ -1,0 +1,1 @@
+(query[:where [?e :onom 899999999][?:99996 ?_][?:db/valid-from nil][?:n6 ?_][?:db/valid-from nil][?:db6 ?_][?:db/valid-from nil][?:lllllmt ?y]])

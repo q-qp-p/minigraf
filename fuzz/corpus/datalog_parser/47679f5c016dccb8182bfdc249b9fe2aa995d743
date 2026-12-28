@@ -1,0 +1,1 @@
+(query[:where(or(or(D 72)(A<)(A<)(A<)(A=))) ])

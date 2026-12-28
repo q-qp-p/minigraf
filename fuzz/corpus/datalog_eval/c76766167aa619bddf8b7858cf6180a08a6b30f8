@@ -1,0 +1,1 @@
+(query [:where [? ysnEqff ?]  [?h?e qfn ?g]  [?e ?lfn ?g]  [$e:db/tx-id :a]  [(>?n "e")]])

@@ -1,0 +1,2 @@
+(query [:find ?e:where [/vali ?][?e aafsact ?_][?e:db/valid-to"e"][:?e aaa ?_][?e aaat ?_][?e:db/valid-to"]e"][:e/en
+t ?y]])

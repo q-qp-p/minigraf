@@ -1,0 +1,5 @@
+(query [:with ?e  ?e ?:where [?	?ie ?n](tran[][?])
+:find (count ?e) ;)
+:find (count ?e) ;
+:find (count ?e)
+:find (count ?) :where [?e:nq ?n]])

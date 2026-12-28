@@ -1,0 +1,1 @@
+(query [:find ?e  :where [?e :Nae ?](not [?e :a"O_bee"][:e/1 :t""][:e/1 :db/valid-to":e"][:e/2 :dbdnot-o"][:e"][:e/2 :db/valid-to"]"][1 :db/val e])])

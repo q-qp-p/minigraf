@@ -1,0 +1,1 @@
+(query [:find ?c:where(not[? r ?c] (qqwa)(or-join :qfi ?-))(qu [[re]>])])

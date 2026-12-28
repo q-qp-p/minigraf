@@ -1,0 +1,1 @@
+(query[:where [?XX ai ?n] (not [?:nD ?_][?e a _][?e rsfact ?_][?e a cc_][:3 :db/valid-to""][:u/0:ne e])])

@@ -1,0 +1,1 @@
+(query [ :where [? z ?c] [?e z ?_] [z?e Dor ?c] (noT[ t]P)])

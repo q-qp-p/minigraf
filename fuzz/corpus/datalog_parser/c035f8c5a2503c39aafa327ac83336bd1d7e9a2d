@@ -1,0 +1,1 @@
+(query [:where[:ul ?e "A"][:u a a] (not [?ul:db/tx-id ?e?e]):where [?e C ?d]])

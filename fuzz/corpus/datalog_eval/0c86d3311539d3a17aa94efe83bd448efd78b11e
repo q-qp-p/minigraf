@@ -1,0 +1,2 @@
+(query [ :where [?:olr ?c] (or[?e_:w[?$e :m(?)]])
+])

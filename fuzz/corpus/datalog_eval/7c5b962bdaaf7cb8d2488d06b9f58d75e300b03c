@@ -1,0 +1,2 @@
+(query [ :where [?Cmmmmmmmm ?l ?c][?e ? ?c] (not[?e:db/tx-id ?c]  [Be lFyn(query [:f ]e)
+])])

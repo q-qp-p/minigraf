@@ -1,0 +1,1 @@
+(query [ :where [?e?Ply e?n ?s02] (or[(>=?n "e")??])])

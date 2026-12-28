@@ -1,0 +1,1 @@
+(query [ :where(nz[u])[?e:na n] (not [? d t3]):where [?:na ?n] (t [Z])])

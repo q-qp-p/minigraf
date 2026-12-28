@@ -1,0 +1,5 @@
+(query [:where [?e ?loFF ?c] (not(q? :where [])(qqqquery [??])[
+*?e:ee]) (not(quq?e :where [?e ])(qqqy :re [?e ])(qqquwqqqy :r)[
+*?e:ee]) (not(quqe [?e ])(qe [??])[
+*?e:ee]) (not(quq? :where [?e ])(qqy :re [?e ])(qqqqqqquwe [?e ])(qqqqqqqere [??])[
+*?e:ee])])

@@ -1,0 +1,1 @@
+(query[:where (p?e 2)(A:b)(E:e)])

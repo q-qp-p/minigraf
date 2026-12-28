@@ -1,0 +1,1 @@
+(query [:find ?e  ?e :where [?e :name ?35n3115en] (not [?e ned ?e?e]):where [?:e ?n] :where [e aaa aa][Ee a  _1374546915kn] (not [?e :bdnene? a?e]):where [?e eiae ?_][a aE eaa?_][Ee 22n] (not [?e :banned ?e?e]):where [?e :nae ?_][Ee a  __4444n] (not [?e :baned ?e?e]):where [?e :name ?n] :where [?e aaaaaaaeiae ?_][Ee a  _][?e?e aaa aa?_][Ee a  _44444444444] (nlt :db/tx-count[e])])

@@ -1,0 +1,1 @@
+(query [:with ?e  ?:where(not-join[?e][?:bdlid(query [:?e])])(not-join[?e][?:e/dbna( [e])]) :where [?e:n ?n],,])

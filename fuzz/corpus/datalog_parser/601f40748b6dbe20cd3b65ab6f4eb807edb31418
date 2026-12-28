@@ -1,0 +1,1 @@
+(query [:where [?e a n] (or-join [ ?e ?e ?n][?j jj ?jn])])

@@ -1,0 +1,2 @@
+(query [:where [?:ned ?,] (not(ury [u])
+ [? :db/valid-to ?])])

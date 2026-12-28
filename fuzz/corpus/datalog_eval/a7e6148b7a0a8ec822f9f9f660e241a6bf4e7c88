@@ -1,0 +1,2 @@
+(query [:find ?e :where [?e ?GFFFF?nFFFF ?c] (not-join [?e] [?__ ?ivteez ?_xerm8e](qn)(rwl13e :wnnye)(q?eqqq)(qqq1?rule)(q?eqqqneFFfu?_BBq)(qKqq8?e :nqwqqnq(lh)e)(le)(qerule)(q?)(qqq1?rcccccccccccccccBGFfFFfu?_BBq)(qKqq8?e :nq(Lh)e)(le1qq)(qqq1?rule)(q?eqqqneFFfu?_BBq)(qKqq8?e :nqwqqnq(lh)ele)(q?eqqq)(qqele)(q?eqqq)(qqq1?rulR)(q?eqqqne :wnncccccccFGFF-id))]
+)

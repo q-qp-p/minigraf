@@ -1,0 +1,1 @@
+(query[:where [?e :name ?n] (not [?e bd ?e?e])[?e?e aa a][E a _](nlt [])])

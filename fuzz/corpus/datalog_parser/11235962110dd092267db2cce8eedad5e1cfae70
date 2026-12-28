@@ -1,0 +1,1 @@
+(query [:where[?j ?#{4. 0.nil "5""OOO(nmt"}][? ? ?]])

@@ -1,0 +1,1 @@
+(query [:find ?0:where (or(p ? ?e ?e?e  ?d ?nd )(q))])

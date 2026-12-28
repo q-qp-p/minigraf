@@ -1,0 +1,1 @@
+(query [ :where [?mmmlmmmmmmmmmmmmL ?lynneuFFnnuEEEEEEqfn ?c]  [?e ?lysnufn ?c]  [?equq ?lunufn ?c] (not-join [?lysnufn ?c] [:e:db/t ?g]  [?e ?lynnfn ?g]  [:e:db/tx-id  c?] [?e ?lyke e])])

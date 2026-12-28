@@ -1,0 +1,1 @@
+(query [:where [?:hlr ?c01?72] (or[ea fenm s] (or[ea enm]) [(>=)s]  e ??[lyn0 ?])])

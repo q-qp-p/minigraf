@@ -1,0 +1,1 @@
+(query [:find ?e :where [?e ?lnun ?](or-join[? ][ ?eee ? ?ec])])

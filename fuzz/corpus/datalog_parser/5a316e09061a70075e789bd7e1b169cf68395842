@@ -1,0 +1,1 @@
+(query [:where[$e ?e vv ](not [?j :a ?][$e:db/valid-to ?_][ 0trac-a ?_][$e:db/valid-to CC])])

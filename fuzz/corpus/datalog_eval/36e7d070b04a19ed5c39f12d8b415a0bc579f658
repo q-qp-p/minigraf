@@ -1,0 +1,2 @@
+(query [:where[?lr /C] (n68_:F) (not(q<))(not(q<""<er)) (not(q<<)) (not(q<bu))]
+)

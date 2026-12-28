@@ -1,0 +1,1 @@
+(query [:any-valid-time:find ?n :where [?e ?nmjynyn ?g]  [?e:db/valid-to ?s]  [?e ?nEfnb/valid-at ?s]   [?_?e ?6e ?n] [(>=?n "e")]])

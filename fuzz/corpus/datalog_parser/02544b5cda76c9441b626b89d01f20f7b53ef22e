@@ -1,0 +1,1 @@
+(transact [[:e/1 :nale ""][:e/1 :nale ""][:e :ne "A"][:e/1 :nale""][:e/1 :nale ""]])

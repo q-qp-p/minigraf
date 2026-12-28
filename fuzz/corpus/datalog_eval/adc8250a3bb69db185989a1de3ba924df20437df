@@ -1,0 +1,1 @@
+(query [:find ?n :where [?e _EF ?]  [$e:d-n ?g]  [$elynn?e ?g]  [$e:db/tx-id :c]  [$e:db/tx-id :c]  [?e qfn ?g]  [?e ?lyn/tFFy(>=?n "Qe")]])

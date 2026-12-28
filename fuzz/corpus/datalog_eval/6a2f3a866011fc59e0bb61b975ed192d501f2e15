@@ -1,0 +1,1 @@
+(query [:find ?n ?s:where [?e ?Fnnel2e ?n] [(>=?n "")] [(>nil "e")?s]  [?e ?lyen ?n]])

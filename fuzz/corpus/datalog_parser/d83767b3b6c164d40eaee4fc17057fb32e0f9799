@@ -1,0 +1,1 @@
+(query [:find (c ?e)  (co ?e)  (count ?e) :where [?e:nae ?n]])

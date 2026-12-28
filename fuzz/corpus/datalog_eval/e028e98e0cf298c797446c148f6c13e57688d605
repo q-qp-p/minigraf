@@ -1,0 +1,2 @@
+(query [ :where [?q mor ?c] (not-join [?lsns]  [?e ?ly(ur[?e ?cci-?e e])])(
+or[ca  ?l8e ?])])

@@ -1,0 +1,1 @@
+(query [:find ?e :where [? ??d ?] (o(eq2077?Hn) )[?e:N:n] (or-join[ ? ?][_j a?e :n])])

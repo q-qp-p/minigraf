@@ -1,0 +1,7 @@
+(query [:with  ?:where [?	 :Name ?n](not-join[?][e:db/valid (query [:?rue])])
+(not-join[?][e:db/val (query [:?rue])])
+:find (count ?e) ;:with/valid n
+:find  ?e ?:where [?	 :Name ?n](not-join[?][e:db/valid (query [:?rue])])
+:find (count ?e) ;e])])
+:find  ?e ?:where(not-join[?][e:db/valid (qwi[:?erue])])
+:find (count ?e) :where [?e:nae ?n]])

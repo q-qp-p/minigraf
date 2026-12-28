@@ -1,0 +1,5 @@
+(query [ :where [?ehO:ocr ?] :where [?ehO:ocr ?] [?ehO:r ?c] (or[?e?:where[:m()]])
+ (or[:nam ?l [?e :m()]])
+ [?ehO:r ?c] (or[?e?:where[:m()]])
+ (or[_  ?l [?e :m()]])
+])

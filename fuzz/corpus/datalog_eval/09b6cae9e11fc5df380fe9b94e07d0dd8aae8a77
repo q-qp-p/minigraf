@@ -1,0 +1,2 @@
+(query [:find ?e :where [?e ?GFFFF?nFFFF ?c] (not-join [?e] [?__ ?d--eez ?_herm0e](q ?FFF:alicecccAr))( not(qqm:o?_:cccccccbobAr))( not(qqm:cccccccccccccccccccccccccccccAr))( not(qqm:ckccccccccccccciccccAr))( not(qqm?_:cccccccbobcccAr))( not(qqm:cccccccccccccccccccbAr))( not(qq?_:cccccccboccccbobccccAr))( not(qqm?7:ccccccccciscccAr))( not(q:cccccccccccccccccccb?eAr))( not(qq?_?cccccccbobAr))( not(qqm:cccccccFGFF-id))]
+)

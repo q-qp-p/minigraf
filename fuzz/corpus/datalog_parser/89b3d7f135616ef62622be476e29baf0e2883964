@@ -1,0 +1,1 @@
+(query [:where [?:nae ?,] :where  [?:nad ?,] (not [? :db/valid-to ?_8_8])(qot [b_?])[?:nn ?,] (not [? :db/valid-to ?_8_8?])])

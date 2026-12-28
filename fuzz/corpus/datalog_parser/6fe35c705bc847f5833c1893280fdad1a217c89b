@@ -1,0 +1,1 @@
+(query [:where [?:nae ?,](not [824451b ?_6](n:Tn:T)[(fx 70)  ] (n:T))(not [? :0048246b ?_6](n:Tn:T)[(fx 70)  ] (n:T))(not [561b ?_6]) :where [? :e ??n] (eeKh ?y)[?x(fy) n] (not [?:b ?_?])[?:nae ?,] :where  (not [? 00000401 ?_7_8])(g2 [?])])

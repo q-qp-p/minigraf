@@ -1,0 +1,2 @@
+(query [:where [?1:vA ?fw] (or(m,?q2 ? )) (or(eBO,?y ?u) )])
+;

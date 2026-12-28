@@ -1,0 +1,1 @@
+(query [:where [? a ?_][?e t _][?e:-5o""][:1 :db/valid-to ?y]])

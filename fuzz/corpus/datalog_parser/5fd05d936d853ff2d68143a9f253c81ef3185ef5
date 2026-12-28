@@ -1,0 +1,1 @@
+(query [:where (d 2)(A:_c)(E:0)(d 2)(A:_c)(E:n)(w)])

@@ -1,0 +1,1 @@
+(query [ :where [?e :e ?] (h ?y)[(f ?y) ] (or (and(q6)(ddd) ) )  (n:T o)])

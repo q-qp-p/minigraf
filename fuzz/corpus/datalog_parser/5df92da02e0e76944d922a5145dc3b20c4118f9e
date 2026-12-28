@@ -1,0 +1,1 @@
+(rule [(ar)[?e e ?n] (not(D) [n:e n](AA) [n:ae ?n])])

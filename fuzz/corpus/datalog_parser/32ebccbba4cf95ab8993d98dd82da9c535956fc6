@@ -1,0 +1,1 @@
+(query [:where [?e:name ?n](or[n? $ee n] (OADD) [n$e A](O) [n? $me n] (DD) [n? $eamm An] (O>>))])

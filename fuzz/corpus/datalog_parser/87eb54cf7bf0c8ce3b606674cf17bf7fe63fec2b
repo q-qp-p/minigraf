@@ -1,0 +1,4 @@
+(query [;:wi ?e]
+:find (count ?e) ;])*
+:find (count ?e); ?
+:find (count ?e):distinct :find (count ?e) :where [?e:nae ?]])

@@ -1,0 +1,1 @@
+(query [:with ?:where(not-join[] [(_ ?) ?n](A?nAnnd$n)[([ee])])[nn]])

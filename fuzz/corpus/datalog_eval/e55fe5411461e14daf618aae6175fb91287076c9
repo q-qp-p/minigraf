@@ -1,0 +1,3 @@
+(query [ :where [?e:n?lr ?c] (or[?e?:where[?e :m()]])
+ (or[?e?_  ?n3e []])
+])

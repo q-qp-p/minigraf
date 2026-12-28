@@ -1,0 +1,2 @@
+(query[:where [?:at :z,] (not [? :b ?_A5])(not [? :to ?_4])(qdt [? +:b_])[?:naed ?,] (not(qury [:w ([d?514?])])
+ [? :db/valid-to ?])])

@@ -1,0 +1,2 @@
+(query [:with ?e ?e ?:where [?	 :Name ?n](not-join[][?e:li"cse"][:e/1 :nalu "see"][:2 :vj (q[:?rue])])
+:find (count ?e) :where [?e:na ?n]])

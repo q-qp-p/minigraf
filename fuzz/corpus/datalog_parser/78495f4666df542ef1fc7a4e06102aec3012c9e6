@@ -1,0 +1,1 @@
+(query [:where[?e :a ?v](not[?e:e t][?e d c][?e aad ?e])])

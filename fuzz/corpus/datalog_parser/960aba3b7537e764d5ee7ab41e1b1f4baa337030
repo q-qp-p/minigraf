@@ -1,0 +1,1 @@
+(query [:where [? :valseU ?n] (or(en,?) )(or(efo,?y ?n) )])

@@ -1,0 +1,1 @@
+(query [:where[T?e:r?ookl c][ncT:db/valid-to:f	][TTT:db/valid-to:nc][7col 2] (h [:u])])

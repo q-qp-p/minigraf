@@ -1,0 +1,1 @@
+(query [:where(ACA :n:l0)(u ?y:e):where(q:e?:e)[(f ?y ) ?][(f ?y) ?n] ])

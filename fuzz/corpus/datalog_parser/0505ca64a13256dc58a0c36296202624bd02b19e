@@ -1,0 +1,3 @@
+(query [:with ?:where [?:Name ?n](not-join[]
+[?e :n ?ncc_][?e aa ?_][a?a a e_][C a ??e  ])
+:d e])

@@ -1,0 +1,2 @@
+(query [:with ??:where [?	 :Name ?n](not-join[?e][db$nal(fx ?y) ] (ne ?y:T)[(fx ?y)  ?n] (qqqqqqqqqqw)(nd tOhegAA)[(fx ?y)  ?n] (Ie O)[(fx ?y)  ?n] (nne ?:T)[(fx ?y)  ?n] (nd tOh5OgAeAAO)[( [:?rue])])
+ :db/va[? ?n],,])

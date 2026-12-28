@@ -1,0 +1,1 @@
+(query [:find ? :where [?e :or ?] (not-join [?e/////////////QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQUQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ/////////////////////] [?e :actre:Fe])])

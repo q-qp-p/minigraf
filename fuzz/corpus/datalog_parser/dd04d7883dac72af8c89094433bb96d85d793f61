@@ -1,0 +1,1 @@
+(query[:find ?e:where (notz[u])[?e e ?n] (not [? :de tque])[?:m ?n] (not [? :e tq]):where(no[r])])

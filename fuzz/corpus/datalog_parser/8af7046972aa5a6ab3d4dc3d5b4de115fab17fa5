@@ -1,0 +1,1 @@
+(query[ :where[?:e ?X] (n ?y)[(nx ?y) ](dn  X)])

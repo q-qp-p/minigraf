@@ -1,0 +1,2 @@
+(query [:with  ?:where [?	 :NXme n](ACd ?re 3e):find  ?e:where (not-join[](q)[?e:db/va(ry [:?rue])])
+:find (count  ?e) :where [?e:ruO ?n]])

@@ -1,0 +1,2 @@
+(query [:with ?e :find (count ?e) 
+ ? ?:where [?	 :Na_  ?n](ount ?) :find(count ?e)?:where [?e:n ?n]])

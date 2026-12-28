@@ -1,0 +1,2 @@
+(query [:find ?n :where (qu [n ?n] [fn ]  )[?Ne ?le ?n
+][(>=9."")?]])

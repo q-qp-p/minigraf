@@ -1,0 +1,1 @@
+(query [:find ?n :where[:bob:e ?n] [(>=?n "4E")?_]])

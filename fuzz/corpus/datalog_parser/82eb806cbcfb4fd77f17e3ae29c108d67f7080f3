@@ -1,0 +1,1 @@
+(query [:where [? 3_][?e:nn"e"][?e/e? 5""][:e 14n] (not [:e?:db/tx-id ?e?e]):where [e Ce ?nu]])

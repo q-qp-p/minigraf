@@ -1,0 +1,1 @@
+(query [:where [$ea?a ?_][$a0?  _][$ae:do ?_][$e:db/valid-to a]])

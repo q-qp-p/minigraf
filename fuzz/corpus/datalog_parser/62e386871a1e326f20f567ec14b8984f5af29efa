@@ -1,0 +1,2 @@
+(query [ :where [? 2_][?:na"e"][?e/e 7e] (not		[:e:db/tx-id e])])
+;

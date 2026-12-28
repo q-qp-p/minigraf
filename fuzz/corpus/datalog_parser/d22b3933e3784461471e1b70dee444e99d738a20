@@ -1,0 +1,1 @@
+(query[:with ?e ?o:where[?:a ?] :with  ?e?:with ?o:where[e :N n] :with   ?:with ?z :where])

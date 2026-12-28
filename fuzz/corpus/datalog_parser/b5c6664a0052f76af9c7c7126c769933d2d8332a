@@ -1,0 +1,2 @@
+(query [:where [?O,?y ?nw] (or(enm,?q7 ?n) )[? :v ?or] (or(nO,?y ?u) )])
+;

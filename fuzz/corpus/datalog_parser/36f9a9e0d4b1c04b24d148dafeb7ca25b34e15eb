@@ -1,0 +1,3 @@
+(query [:with ?:where [?	?kNa ?_](t*)
+:find (count ?e);wry[:w] :
+(count ?e) :find (count ?e) :where [?e:ean ?n]])

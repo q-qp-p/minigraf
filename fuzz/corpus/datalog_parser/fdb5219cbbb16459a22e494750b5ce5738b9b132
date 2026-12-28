@@ -1,0 +1,7 @@
+(query [:where [?	 :NXme ?n](transact[][?e:db/vali (query [aa??_])])
+:find ;whe?erue]e])U)
+  ?e ?:where [?	 :Name ?n](not-join[][?e:db/ (qu ?e  [:?rue])])
+:find  ?e ?:where [?	 :Name ?n](not-join[][?e:db/valid (qu ?e  [:?rue])])
+:find (count ?e) ;wh])
+  ?e ?:where [?	 :Name ?n](not-join[][?e:db/valid (query [:?rue])])
+:find (count ?e) :where [?e:nae ?n]])

@@ -1,0 +1,1 @@
+(query[:where (u:B#{:a2})])

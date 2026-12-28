@@ -1,0 +1,1 @@
+(query [:where (p ?)(nA:b)(E:e:w)])

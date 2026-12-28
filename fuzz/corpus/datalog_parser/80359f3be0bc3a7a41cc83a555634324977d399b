@@ -1,0 +1,3 @@
+(query[:with ?:where (not-join[]
+[? :e ?_][?e me ?_][ _])
+])

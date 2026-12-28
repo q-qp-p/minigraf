@@ -1,0 +1,1 @@
+(query [ :where(or-join[  ?mj ?1lyfn ?g] [?e:db/tx-id ?c]  [?e ?nneFFE*])])

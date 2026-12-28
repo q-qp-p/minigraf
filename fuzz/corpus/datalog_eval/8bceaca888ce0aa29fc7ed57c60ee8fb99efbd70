@@ -1,0 +1,2 @@
+(query [:find ?e:with ?c:where [?e :color ?c] (not[e ef ?3]  [?e ?lEEEEEEEdUE? ?g]  [?e ?lynnf ?l] (i- eq or ?not[e]-))]
+)

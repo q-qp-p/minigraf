@@ -1,0 +1,1 @@
+(query [:any-valid-time:where (nu:q)(e :wn)(qwnn2?:w)])

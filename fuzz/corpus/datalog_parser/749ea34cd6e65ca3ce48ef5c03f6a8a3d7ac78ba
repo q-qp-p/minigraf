@@ -1,0 +1,1 @@
+(query [:where [?DDDDDDD:N ?n](r[e])[?e :d ?n] (not [?e tne e])])

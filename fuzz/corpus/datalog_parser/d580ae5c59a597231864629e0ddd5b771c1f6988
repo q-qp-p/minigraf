@@ -1,0 +1,5 @@
+(query [:with ?e  ?e ?:where [?	 :NXme ?n](trcj[][?e:db(query [:?rue])])
+:find (count ?e) ;e
+:find  ?e ?:where [?	 :Name ?n](not-join[][?e:drom ?e?_][?:db/nnnn???6i3 ?_][?:db/valid-from ?e?_][?:db/vnnnjj (query [:?rue])])
+:find (count ?e) ;?erue])])
+:find (count ?e) :where [?e:nae ?n]])

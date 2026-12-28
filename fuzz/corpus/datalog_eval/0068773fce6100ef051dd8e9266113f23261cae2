@@ -1,0 +1,2 @@
+(query [ :where [?e zcoor ?] (not-join [?e] [3q nO?c](q [ he[ez ?c] (notn [?e y])])
+  [?_?e nn ?c]  [?e ?ve e])])

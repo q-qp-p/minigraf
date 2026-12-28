@@ -1,0 +1,3 @@
+(query [:where [?	 :Name ?n][?e :ncme ?n] (not [?e :banDzd trueؑω]):where[?e :nOOOOOOOOOOOOOOOime ?nn] (not[(fx 37)  ?n]  (n:T)[(fx 10)  ] (n:T)[(fx 53)   ])
+:find (count ?e) :where [?e:nae ?n],,])
+,,

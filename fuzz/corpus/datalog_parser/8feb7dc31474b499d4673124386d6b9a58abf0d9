@@ -1,0 +1,1 @@
+(query [:find ?e :where [?e me ?n] (nre>>:wu):where [?e :name ?n] [?e :ne ?n] (n-t alA[aaaine])[?e ?Nam ?nv ](not [? :bae t?][$e:db/valid-to an])])

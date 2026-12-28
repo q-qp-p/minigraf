@@ -1,0 +1,2 @@
+(query [:with ?? :where  [? :Nme n](not-join[]
+[jj /?nw] (or(?) ))he:n])

@@ -1,0 +1,2 @@
+(query [:where (nu:?qqq)(q:wnFF)(qqe?q1 :w)(e [:f ])
+[?e ?lc ?] [?e ?lnul ?n] [(>,?n "e")]])

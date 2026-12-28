@@ -1,0 +1,1 @@
+(query[:any-valid-time:where[?e:N ?n] (i5d ?0)(A:n0)(t [])])

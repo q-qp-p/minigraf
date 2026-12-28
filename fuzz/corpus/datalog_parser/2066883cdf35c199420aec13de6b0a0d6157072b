@@ -1,0 +1,4 @@
+(query [:with ?e ?:where [?	 :me ?n](or-join[][?e:dbo()])
+:find ?:where(not-k:f[]
+[?cc(w[:erue])])
+:find (count ?e) :where [?e:nae ?n]])

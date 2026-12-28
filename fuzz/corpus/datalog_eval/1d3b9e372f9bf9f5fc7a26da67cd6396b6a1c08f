@@ -1,0 +1,1 @@
+(query [ :where [?eh :cnuor ?c] (or(wnn)(and) q?:w)])

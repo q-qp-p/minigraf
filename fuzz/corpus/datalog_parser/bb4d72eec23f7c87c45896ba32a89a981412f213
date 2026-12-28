@@ -1,0 +1,1 @@
+(query [:where (or(o,?n) )[? :A ?n] (or(enO,y) )]);

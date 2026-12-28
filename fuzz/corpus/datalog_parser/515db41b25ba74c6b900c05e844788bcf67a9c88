@@ -1,0 +1,2 @@
+(query [:with ?:find  ?e ?:where [?	 :Name ?n](not-join[](q=ufry []75)(que--) (qlm0 ?-s ?--)(quco ?5------) (qam--) (qum0 ?-------)(--)(qu ?---q----) (q ?--)(quco -) (qum0 ?5------) (q )(qucnot-in?----)(---q----) (q ?--)(quco ?4------) (------) (q ?--)) (qu--)(q:nil0)
+:find (count ?e) :where [?e:nae ?n]])

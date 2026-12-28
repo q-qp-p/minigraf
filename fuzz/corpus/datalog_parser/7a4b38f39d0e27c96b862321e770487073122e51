@@ -1,0 +1,4 @@
+(query[;:wi(t ?e
+:find (count ?e) ?n;[:?rue?i)])
+:find (count ?e):distinct ;wu?:])uet
+:find (count ?e) :where [?e:n ?n]])

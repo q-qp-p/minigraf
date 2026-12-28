@@ -1,0 +1,1 @@
+(query [:where(ueO ?y:e)[(fx ?y) ?][(x ?y)?nn][(fx ?y) ?n] ])

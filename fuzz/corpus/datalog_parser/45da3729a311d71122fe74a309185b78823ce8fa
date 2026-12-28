@@ -1,0 +1,4 @@
+(query [;)
+:find(count ?e) (count ?e) ?n;])
+:find(count ?e)
+(count ?e):where [?e:e ?n]])

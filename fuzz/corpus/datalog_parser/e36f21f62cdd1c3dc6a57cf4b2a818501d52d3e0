@@ -1,0 +1,1 @@
+(query [:find ?e  ?e :where [re [?e :nam]?n](not [?_?e :d true]):where [e aMe ?n] (not [_ :ba true]):where [?e :ng ?n] (not [?_e :d true]):where [? e ?n] (not [:?e :b ?_8eؑ߉])])

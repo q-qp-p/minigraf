@@ -1,0 +1,1 @@
+(query [:where(queOO ?y:T)[(boolean? ?y) ] (t([])00TT)])

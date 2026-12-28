@@ -1,0 +1,2 @@
+(query [:find ?hc:where [?e r ?c] (not[?e u?lye ?n][()?c] (i-))]
+)

@@ -1,0 +1,1 @@
+(query [:where(not-join[?jj ?d ?ot ? ?n] ?t) 4w])

@@ -1,0 +1,1 @@
+(query[:where [? aae ?_][?:d ?_][?e a c][?e aa ?_][?e a ccc][?:db/tx-count c][?e :aa _] (nlme ?t[])])

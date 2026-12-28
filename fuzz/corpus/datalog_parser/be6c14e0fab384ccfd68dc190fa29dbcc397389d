@@ -1,0 +1,1 @@
+(query [:where (ne ?y:T)[(float? ?y)?] (zT)[(float? ?y)?n] (nd td)])

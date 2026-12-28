@@ -1,0 +1,2 @@
+(query [:find ?e0:where [?e0:ne ?n] (n:nal
+) [?e:e n] (not(SS0)(A?4)(E:n0)(S0)(pp) )[6t y]])

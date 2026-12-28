@@ -1,0 +1,1 @@
+(query [:find ? :where [?u ?lnu2yc ?]  [?e ?ynn5 ?cn ](or[ ?:nam ?e,])])

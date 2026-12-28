@@ -1,0 +1,2 @@
+(query [ :where [?e :nann? ?e?_][?:db/?aea ?_][?:db/valid-from ?883555e?][?:db/valid-from ?0000000][?:db/valid-from ?1000919][?:db/valid-from ?9999911125?e][:e/en
+:db ?_]])

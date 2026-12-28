@@ -1,0 +1,4 @@
+(query [:where[?	 :NXme ?n](tran[][?e:db (y [A8A1:?rue])])
+:find (count ?e)
+:find  ?e ?:where [?	 :Namm ?n](not-join[][?e:diAlrom ?e?_][?:db/nn3 ?_][?:db/valid-from ?e?_][?:nnnnnnjjj(query [0 0000e])])
+:find (count ?e) :where [?e:nae ?n]])

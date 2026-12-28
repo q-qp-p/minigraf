@@ -1,0 +1,1 @@
+(query [:where [? 8e?] (n ?y)[(x ?y) ?n] (d w)(I 0)])

@@ -1,0 +1,2 @@
+(query [:with ?n ?e ?:where[?:N ?n](r[])
+:find(p ?e):where [?e:ne n]])

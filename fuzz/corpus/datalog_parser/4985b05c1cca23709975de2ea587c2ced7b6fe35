@@ -1,0 +1,3 @@
+(query [:where [?	 :Nkme ?n](not-join[]
+[?e :ame c?_][?e c n][x() ?] (n)[<(f ?y)A?n])
+:f])

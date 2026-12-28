@@ -1,0 +1,1 @@
+(query [:where [$e:c F][$e :l Fc][$e :l c][$e :d o](n)])

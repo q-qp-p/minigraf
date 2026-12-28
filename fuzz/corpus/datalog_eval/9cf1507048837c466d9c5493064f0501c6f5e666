@@ -1,0 +1,1 @@
+(query [:where [?_?h ?colnuo2 ?c] (or[:n ?l1e ?])])

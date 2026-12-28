@@ -1,0 +1,2 @@
+(query [:with ?:where  [?	me n](not-join[]
+[?e ame cc_][?e aa ?_][? accc( [:e])]):find (count ?e) :where[?e:n ?n]])

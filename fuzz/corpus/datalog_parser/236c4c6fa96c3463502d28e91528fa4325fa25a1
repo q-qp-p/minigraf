@@ -1,1 +1,0 @@
-(query[:where (not [?_ :d true]):where[?:n ?n] (not [?_ :d true])])

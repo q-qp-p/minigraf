@@ -1,0 +1,2 @@
+(query [;wr
+:find (count ?e) :where [?e:dle "e"][:e/0 :naa"e"][:e/0 :db/valid-to"]"][:e/1 :nae ?n]])

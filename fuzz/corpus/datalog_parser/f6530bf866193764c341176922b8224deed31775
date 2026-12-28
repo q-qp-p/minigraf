@@ -1,0 +1,1 @@
+(query [:where(p ?)(E 0)(A:?:f)(AA:e 8)])

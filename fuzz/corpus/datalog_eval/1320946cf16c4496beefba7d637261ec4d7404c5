@@ -1,0 +1,1 @@
+(query [:where (u:qnqn)(q:o nil:w2:w)])

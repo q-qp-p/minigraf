@@ -1,0 +1,1 @@
+(query [:find ?n:where  [?e ?l3e ?n ][(>=7 "ne")] [(collect-set)?]])

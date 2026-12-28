@@ -1,0 +1,1 @@
+(query [:where[?:n ?] (ov(e[({c{"i"l}})]) ) ])

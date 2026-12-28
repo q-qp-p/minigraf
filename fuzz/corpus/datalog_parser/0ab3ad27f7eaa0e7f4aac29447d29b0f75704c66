@@ -1,0 +1,1 @@
+(query [:find ?e :where[?e :e ?] (nehe65 ?y)[(fx ?y)  ?n][(fx  ?y)  ?n] (d:T)[(fx ?)  ?n]])

@@ -1,0 +1,1 @@
+(query [:where[?u me ?n](n [b e]):where[?e N vv](not [e d c?_][?g:db/valid-from meeru])])

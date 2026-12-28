@@ -1,0 +1,2 @@
+(query [:where (n(<)) (nt(q<CC)) (kt(q<GCCCC)) (nk(q<CCC))]
+)

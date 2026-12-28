@@ -1,0 +1,1 @@
+(query[:where [?e e n] (or (and(q368)(u233) [OA e ?](PDdm)  [?e :n n] (or (and(q24d) [OA e ?] (PDDm) [n? :e0le ?n](O)>) ) [0] (OA)>) ) [0]])

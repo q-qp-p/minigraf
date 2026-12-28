@@ -1,0 +1,1 @@
+(query[:where[?:m ? ][?e:l ""][:/ :db/valid-to"b"]])

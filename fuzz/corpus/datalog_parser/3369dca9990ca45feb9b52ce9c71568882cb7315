@@ -1,0 +1,2 @@
+(query[:where [? :/ ?n] (or(e2)(A)(E0)(A
+o))])

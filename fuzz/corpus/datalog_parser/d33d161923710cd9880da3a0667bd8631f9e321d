@@ -1,0 +1,2 @@
+(query [:where [?	 :Nme ?n](not-join[?][?_?:enalid (u e)]):find (count ?e) :where [?e:nqe n]])
+,

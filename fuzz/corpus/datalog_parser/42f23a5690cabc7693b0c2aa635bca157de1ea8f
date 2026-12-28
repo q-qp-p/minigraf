@@ -1,0 +1,1 @@
+(query [:where [?Ujj:db/valid-at _][?jhjjj:db/valid-at _]:where [?j:db/valid-at _]:where [?:db/valid-at _]])

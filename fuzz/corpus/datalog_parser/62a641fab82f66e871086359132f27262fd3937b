@@ -1,0 +1,1 @@
+(query [:where  (or(nTT ?TTTT ?pr ?0)(e>?)) ])

@@ -1,0 +1,1 @@
+(query [:find ?e :where [?e :oom nil][?:Ab/vllll ?O][?:db/valid-from nil][?:9lifro ?y]:distinct])

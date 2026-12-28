@@ -1,0 +1,1 @@
+(query [:where [e e n] (or (and(q0)(E:f)(BE)(AAS)(A)(A?,n)(H3v)(u20)(d) ) ) [5xat ?]])

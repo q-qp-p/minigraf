@@ -1,0 +1,2 @@
+(query [:where [?	me ?n](not-join[]
+[?e :name cccc_][?e aa ?_][?e aaa ?_][CeCe a ?_][u :name ?n][?e aa ?_][?e aaa ?Y][eCe a ?_][?e accvalid (q?ry)]) :where [?e:nae ?n]])

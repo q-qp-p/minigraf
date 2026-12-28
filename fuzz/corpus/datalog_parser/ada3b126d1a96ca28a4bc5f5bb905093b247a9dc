@@ -1,0 +1,1 @@
+(query [ :where (or-join [](d)[(ier ?y?) ][bjj?b ?:c ])])

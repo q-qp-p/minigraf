@@ -1,0 +1,3 @@
+(query [:with ? ?:where [?	 :Name ?n](not-join[?e][jhjllj ?(fx 70)  ] (n:T))(not [? :0001b ?_6][?:truealid (que)])
+:find  (count ?e) :where [?e:nae ?n],,])
+,,

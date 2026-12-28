@@ -1,0 +1,1 @@
+(query [:where [?e :e n] (or-join [ ?g ?e ?_?e/0cccc?_][?e:db/valid-from _][?e:db/valid-from sc/_][?e:db/valid-from s?_HK])])

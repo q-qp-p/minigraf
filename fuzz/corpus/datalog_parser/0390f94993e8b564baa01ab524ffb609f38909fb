@@ -1,0 +1,1 @@
+(query [:any-valid-time:where[?a:N ?n] (nt [true]):where(n[true])])

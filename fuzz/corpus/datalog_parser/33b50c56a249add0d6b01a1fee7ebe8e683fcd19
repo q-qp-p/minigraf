@@ -1,0 +1,9 @@
+(query [:with ?e  ?e ?:where [??	 :Name ?n](not-join[?e][?:e/dbnalid (query [:?rue])])
+ (count ?e) ;wryact[])
+:find  ?e ?:where [?	 :Name ?n](not-join[?e][?:e/lid (false [:?r])])
+:find (count ?) ;whe?erue])])
+:find  ?e ?:where [?	 :Name ?n](not-join[?e][?:e/dbnalid (query [:?rue])])
+ (co-unt ?e) ;])
+:find  ?e ?:where [?	 :Name ?n](not-join[?e][?:e/dbnalid (query [:?rue])])
+[?e:nae ?n],,])
+,,

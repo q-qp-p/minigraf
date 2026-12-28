@@ -1,0 +1,1 @@
+(query [:where (E:A)(or(qu?)(or(qn0)(not(q?e))(orqe)))])

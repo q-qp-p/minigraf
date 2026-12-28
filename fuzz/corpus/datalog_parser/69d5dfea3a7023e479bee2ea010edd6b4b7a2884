@@ -1,0 +1,1 @@
+(query [:where(e ?y:T)[(x :y) ?n](dTn TT)[(integer? ?y) ?n] (nd:X)])

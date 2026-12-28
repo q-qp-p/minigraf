@@ -1,0 +1,2 @@
+(query [:with ? ?  ?e ?:where [?	 Nme ?n](tr[])
+:find (count ?e) :where [?e:n ?n]])

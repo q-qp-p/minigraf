@@ -1,0 +1,1 @@
+(query [:find ?e :where [?e ?l ?1](or[ ?eee ? ?e,])])

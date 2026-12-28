@@ -1,0 +1,1 @@
+(query [:where[? ?nnm nil][?e ?lyn ?n] [(>=?n "lye")]])

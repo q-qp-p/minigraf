@@ -1,0 +1,1 @@
+(query [:find   ?:where [?:Nme ?](not-join[](q-==ry [:w])[?e:id (qury)]) :where [?e:ne ?n]])

@@ -1,0 +1,1 @@
+(query [:where [?:n"?_"][:e ? "ce"][:eud ? "de"][:g ?"de"][gg ?e :fh]])

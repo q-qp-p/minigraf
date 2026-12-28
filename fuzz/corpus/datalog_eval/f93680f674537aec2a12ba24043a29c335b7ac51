@@ -1,0 +1,2 @@
+(query [:where [?e ?loFF ?c] (not(quwjeroFF ?c)[
+*?e:ee] [?e ?loFF ?c] )])

@@ -1,0 +1,2 @@
+(query[:where [?	ae ?n](not-join[?ejj ? ?W](no(202)) [? :db/tx-id ??])
+]),

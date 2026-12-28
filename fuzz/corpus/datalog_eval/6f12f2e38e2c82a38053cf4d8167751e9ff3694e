@@ -1,0 +1,1 @@
+(query [ :where [?e ?v ?c] (not [?e:c1ni:zFe])])

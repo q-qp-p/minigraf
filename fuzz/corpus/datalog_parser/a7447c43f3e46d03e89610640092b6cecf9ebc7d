@@ -1,0 +1,1 @@
+(query[:with ? ?e:where(or-join[][?e:d ?_][?e aa ?_][Cee a H]o)])

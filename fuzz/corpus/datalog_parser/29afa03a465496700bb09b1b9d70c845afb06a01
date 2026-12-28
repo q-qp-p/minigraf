@@ -1,0 +1,4 @@
+(query [:where [?:nae ?,] :where [?:na ?,] (not(query [:wh])
+ [? :db/valid-to ?_8_8])(qot [? 6300-x +:b_])[?:naed ?,] (not(query [:where [] :where [?:nd :z,] (t 6?3 [001824552?])])
+ [?:db/valid-to ?_8_8])(qot [?pMx +:b_])[?:naed ?,] (not(query [:where(t [52?])])
+ [? :db/valid-to ?_8_8])(qot [? 63001823b ?_db_])])

@@ -1,0 +1,1 @@
+(query [:where(or(p  ?_>)(a[rp(e,)]??))(or(pA ?_>?y) ) ])

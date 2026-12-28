@@ -1,0 +1,1 @@
+(query [, :where [?e ?FF ?c] (not-join [?e ] [(>nil "Me")?s]  [??ea ?lynfynnueVqfl2e ?o] [(>nil "Me")?s]  [?ea ?lynnueqfynnueVqfl2e ?o] [(>nil "Me")?s]  [??ea ?lynfynnueVqfl2e ?o] [(l "Me")?s]  [?ea ?lynnue?FFnEEEEEqfn ?cc] [?e 0 ?ke])])

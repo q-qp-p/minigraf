@@ -1,0 +1,1 @@
+(query[:find ?e :where [?e l ?c] (r:w([:her(u{}h[erz])]))])

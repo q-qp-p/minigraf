@@ -1,0 +1,1 @@
+(query [:find ?e :where [?e 4n ] (ne ?y:w)[(fx ?y)  ?n] (nd  O)[(string? ?y)  ?n][(fx ?y) ?n] (ne ?q Z)])

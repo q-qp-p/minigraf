@@ -1,0 +1,1 @@
+(query [:where   [?_?e ? ?corn]  [?_?e ?ly7670 ?n]  (or-join[][e?=ae])])

@@ -1,0 +1,1 @@
+(query [:where [?e :e n] (or-join [ ?eT?ue44T ?t7? ?TTT ?T? ?Tc_][?e:db/valid-from _HK])])
